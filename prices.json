@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:11:43.240Z",
+ "updated": "2026-12-11T22:09:51.492Z",
  "source": "aldi.co.uk catalogue",
  "items": {
   "a0": {
@@ -23,12 +23,12 @@
    "image": "0fdfa0f4-3845-46af-94f6-9dc8bf11d285/cowbelle-skimmed-milk-0-5-fat"
   },
   "a4": {
-   "price": 169,
+   "price": 179,
    "sku": "000000000000417584",
    "image": "fb259109-9f17-403f-83f8-15a183c4cba5/cowbelle-filtered-british-semi-skimmed-milk"
   },
   "a5": {
-   "price": 169,
+   "price": 179,
    "sku": "000000000000423400",
    "image": "2b00d045-24dd-4612-b27e-4ff72888ac4a/cowbelle-filtered-british-whole-milk"
   },
@@ -90,7 +90,7 @@
   "a17": {
    "price": 249,
    "sku": "000000000000417633",
-   "image": "1f1e9423-aa43-4c8d-a4db-31edfcd21778/merevale-british-medium-free-range-eggs-12-pack"
+   "image": "073cfa12-cf06-4480-b716-69ffd0a2940b/merevale-british-medium-free-range-eggs-12-pack"
   },
   "a18": {
    "price": 289
@@ -98,7 +98,7 @@
   "a19": {
    "price": 285,
    "sku": "000000000000417635",
-   "image": "25d6d05e-8b84-4eab-b804-87bdf37465a8/merevale-british-free-range-mixed-weight-eggs-15-pack"
+   "image": "cab51006-b50a-45fb-b339-df3381bd6f2f/merevale-british-free-range-mixed-weight-eggs-15-pack"
   },
   "a20": {
    "price": 225,
@@ -223,7 +223,7 @@
    "size": "500 g"
   },
   "cb5": {
-   "price": 135,
+   "price": 129,
    "sku": "000000000000634326",
    "image": "76ded37f-59ff-4c72-a12c-3d821feacda5/gianni-s-rocket-lollies-8-pack",
    "name": "Rocket Lollies 8 Pack",
