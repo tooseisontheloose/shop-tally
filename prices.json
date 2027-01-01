@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:25:59.700Z",
+ "updated": "2027-01-01T13:51:31.596Z",
  "source": "aldi.co.uk catalogue",
  "items": {
   "a0": {
@@ -191,7 +191,7 @@
    "image": "218edc4a-fa45-48e4-afdd-b062d2b853ce/moser-roth-milk-chocolate"
   },
   "cb1": {
-   "price": 119,
+   "price": 99,
    "sku": "000000000423413011",
    "image": "9aadbf13-b822-46f3-b9fc-ccf04e311dff/brooklea-coconut-greek-style-yogurt",
    "name": "Coconut Greek Style Yogurt",
@@ -215,7 +215,7 @@
    "size": "800 g"
   },
   "cb4": {
-   "price": 189,
+   "price": 169,
    "sku": "000000000386637001",
    "image": "3fa00468-346b-4947-941e-29cf17b4dcd7/specially-selected-white-sourdough-sliced-loaf",
    "name": "White Sourdough Sliced Loaf",
@@ -271,7 +271,7 @@
    "size": "500 g"
   },
   "cb11": {
-   "price": 249,
+   "price": 199,
    "sku": "000000000527747001",
    "image": "782f6c4b-3d27-426a-89f4-4efc43e19bfc/harvest-morn-chocolate-protein-granola",
    "name": "Chocolate Protein Granola",
